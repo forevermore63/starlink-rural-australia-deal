@@ -1,22 +1,25 @@
-# Starlink for Rural Australia, Farms & Off-Grid Living
+# Starlink Discount Code, Coupon & Voucher Australia 2026
 
-Fast satellite internet where NBN and mobile can’t reach.
+Looking for a **Starlink discount code**, **Starlink coupon**, or **Starlink voucher**?
 
-## Get the Referral Reward
+Starlink does not offer public promo codes. The working method is a referral link that gives new customers the current reward (typically **A$110** cash or service credit after 2 months).
 
-New customers typically receive **A$110** (cash or service credit) after 2 months when ordering direct through this link:
+## Use This Starlink Discount / Referral Link
 
-**[Order Starlink Now →](https://starlink.com/?referral=RC-DF-17284644-77649-15)**
+**[Get the Starlink Referral Discount →](https://starlink.com/?referral=RC-DF-17284644-77649-15)**
 
-Must be a brand-new Starlink customer. Order directly on starlink.com. Reward amount is confirmed on the order page and can change.
+- Applies automatically — no code to copy and paste
+- Must be a brand-new Starlink customer
+- Order directly on starlink.com (retail kits from Bunnings etc. do not qualify)
+- Reward amount is confirmed on the order page and can change
+- Any current service promotions may also appear at checkout
 
-## Why This Link
+## Best For
 
-- Works almost anywhere in Australia with clear sky view
-- Perfect for farms, acreage, remote properties, and off-grid homes
-- Retail purchases (Bunnings etc.) do **not** qualify for the referral reward
-- Check for any current service discounts (e.g. 50% off Residential for 6 months in select areas) at checkout
+- Rural Australia, farms, acreage and off-grid properties
+- Areas with poor or no NBN / mobile coverage
+- Travellers and grey nomads (Roam plans)
 
-This is an independent referral page. Terms set by Starlink apply.
+This is an independent referral page targeting people searching for Starlink discount codes, coupons and vouchers. Terms set by Starlink apply.
 
 Updated December 2026.
